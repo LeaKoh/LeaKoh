@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Seoyoung Koh (Lea)</h1>
+<h1 align="center">Hi, I'm Seoyoung Koh</h1>
 
 <p align="center">
   <b>AI Researcher | M.S. Student at Korea University</b>
