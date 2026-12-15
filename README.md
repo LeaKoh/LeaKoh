@@ -186,11 +186,6 @@ on Characteristics of Phase Drift**
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
 
-</div>
-
-| Data | Data Collection, Preprocessing, Feature Engineering |
-
----
 
 <p align="center">
   Exploring how AI models perceive, reason, and make decisions.
