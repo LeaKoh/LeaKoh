@@ -149,21 +149,45 @@ on Characteristics of Phase Drift**
 - Music relationship prediction based on harmonic elements
   — Korean patent application, 2024.
 
-## Technical Skills
+
+<div align="center">
+
+## 🛠️ Tech Stacks & Frameworks
+
+### 💻 Languages & OS
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+
+### 🧠 AI & Deep Learning
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-| Area | Experience |
-| :--- | :--- |
-| Multimodal AI | LLaVA, Qwen-VL, InternVL |
-| Deep Learning | LSTM, GRU, Transformer, Autoencoder |
-| Document AI | OCR Correction, Document Understanding |
-| Evaluation | SugarCrepe, ARO, OmniDocBench |
-| Research | Algorithm Design, Ablation Studies, Error Analysis |
+### 👁️ Vision-Language Models
+
+![LLaVA](https://img.shields.io/badge/LLaVA-354D78?style=flat-square)
+![Qwen-VL](https://img.shields.io/badge/Qwen--VL-6554C0?style=flat-square)
+![InternVL](https://img.shields.io/badge/InternVL-247A9A?style=flat-square)
+![PaddleOCR-VL](https://img.shields.io/badge/PaddleOCR--VL-1665D8?style=flat-square)
+
+### 📊 Data Analysis & Visualization
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-356A93?style=flat-square)
+
+### ⚙️ Tools & Infrastructure
+
+![NVIDIA](https://img.shields.io/badge/NVIDIA%20GPUs-76A900?style=flat-square&logo=nvidia&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
+
+</div>
+
 | Data | Data Collection, Preprocessing, Feature Engineering |
 
 ---
